@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^mcp__.*chrome.*__(click|evaluate_script|press_key)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/hooks/browser_guard.py\"",
+            "timeout": 10,
+            "statusMessage": "Checking browser action..."
+          }
+        ]
+      }
+    ]
+  }
+}

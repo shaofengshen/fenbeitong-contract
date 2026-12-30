@@ -11,8 +11,12 @@
 .secrets/
 
 # Local agent/client configuration
-.codex/
-.claude/
+# Only the audited, shareable project hook files below are tracked.
+.codex/*
+!.codex/config.toml
+!.codex/hooks.json
+.claude/*
+!.claude/settings.json
 .dsh/
 .mcp.json
 .vscode/

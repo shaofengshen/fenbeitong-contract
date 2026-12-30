@@ -20,7 +20,7 @@ description: 在分贝通员工端新增或录入合同档案（费用报销 →
    - **不要把浏览器 profile、Cookie、登录数据、会话令牌或真实业务文件提交到 Git。**
 2. 从当前 Agent 环境允许的工作目录启动，上传路径和快照路径使用运行时可写目录。本文示例使用 outputs/browser/ 作为运行期目录；该目录已被 .gitignore 忽略，仅用于本机运行。
 3. 合同原件（PDF 或图片）路径由用户提供；如果只有截图或口头信息，先确认缺哪些字段。
-4. 若当前环境另外配置了操作前安全检查或确认钩子，按该环境的规则执行。本技能包不绑定特定客户端、浏览器 profile 或本机路径。
+4. 本仓库附带通用项目级浏览器确认钩子（Codex：.codex/hooks.json；Claude Code：.claude/settings.json；脚本：hooks/browser_guard.py）。当本仓库作为受信任项目直接打开时，它们会对 click、press_key、evaluate_script 要求人工确认；把技能复制到其他项目时钩子不会自动迁移，需要按该项目的规则另行安装。本技能包不绑定特定浏览器 profile 或本机路径。
 
 ## 必须向用户确认的输入
 

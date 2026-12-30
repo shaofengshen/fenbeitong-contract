@@ -1,0 +1,18 @@
+{
+  "description": "Require confirmation for browser actions that may change page state",
+  "hooks": {
+    "PermissionRequest": [
+      {
+        "matcher": "^mcp__.*chrome.*__(click|evaluate_script|press_key)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 hooks/browser_guard.py --codex-permission-request",
+            "timeout": 10,
+            "statusMessage": "Checking browser action..."
+          }
+        ]
+      }
+    ]
+  }
+}
