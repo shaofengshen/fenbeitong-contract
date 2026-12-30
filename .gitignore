@@ -1,0 +1,60 @@
+# Secrets and local environment
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+.secret
+.secrets/
+
+# Local agent/client configuration
+.codex/
+.claude/
+.dsh/
+.mcp.json
+.vscode/
+.idea/
+
+# Browser profiles, cookies, sessions and runtime output
+.chrome-profile/
+.chrome-profile*/
+.chromium-profile*/
+.playwright/
+outputs/
+tmp/
+logs/
+*.log
+*.har
+*.trace
+*.cookie
+*.cookies
+
+# Contracts and business data
+data/
+contracts/
+attachments/
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.csv
+*.ppt
+*.pptx
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Build/runtime artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
